@@ -5,7 +5,7 @@
 Personal academic portfolio website built from my CV.
 
 ## 🔗 Live Site
-**https://github.com/dasgate77/my-website**
+**https://dasgate77.github.io/my-website/**
 
 ## Structure
 ```
